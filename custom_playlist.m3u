@@ -2,117 +2,117 @@
 #EXTINF:-1 tvg-id="set-hd.sonyliv" tvg-name="SET HD" tvg-logo="" group-title="Hindi Entertainment",Set HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="sab-hd.sonyliv" tvg-name="Sony SAB HD" tvg-logo="" group-title="Hindi Entertainment",Sony Sab HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="pal.sonyliv" tvg-name="Sony Pal" tvg-logo="" group-title="Hindi Entertainment",Sony Pal
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="yay.sonyliv" tvg-name="Sony Yay" tvg-logo="" group-title="Kids",Sony Yay
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="max-hd.sonyliv" tvg-name="Sony MAX HD" tvg-logo="" group-title="Hindi Movies",Sony Max HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="max.sonyliv" tvg-name="Sony MAX" tvg-logo="" group-title="Hindi Movies",Sony Max
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="max2.sonyliv" tvg-name="Sony MAX 2" tvg-logo="" group-title="Hindi Movies",Sony Max 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="wah.sonyliv" tvg-name="Sony WAH" tvg-logo="" group-title="Hindi Movies",Sony Wah
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="pix-hd.sonyliv" tvg-name="Sony PIX HD" tvg-logo="" group-title="Movies",Sony Pix HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten1-hd.sonyliv" tvg-name="Sony Ten 1 HD" tvg-logo="" group-title="Sports",Sony Ten 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten1.sonyliv" tvg-name="Sony Ten 1" tvg-logo="" group-title="Sports",Sony Ten 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten2-hd.sonyliv" tvg-name="Sony Ten 2 HD" tvg-logo="" group-title="Sports",Sony Ten 2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten2.sonyliv" tvg-name="Sony Ten 2" tvg-logo="" group-title="Sports",Sony Ten 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten3-hd.sonyliv" tvg-name="Sony Ten 3 HD" tvg-logo="" group-title="Sports",Sony Ten 3 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten3.sonyliv" tvg-name="Sony Ten 3" tvg-logo="" group-title="Sports",Sony Ten 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten4-hd.sonyliv" tvg-name="Sony Ten 4 HD" tvg-logo="" group-title="Sports",Sony Ten 4 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten4.sonyliv" tvg-name="Sony Ten 4" tvg-logo="" group-title="Sports",Sony Ten 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten5-hd.sonyliv" tvg-name="Sony Ten 5 HD" tvg-logo="" group-title="Sports",Sony Ten 5 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-id="ten5.sonyliv" tvg-name="Sony Ten 5" tvg-logo="" group-title="Sports",Sony Ten 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
-#EXTVLCOPT:http-cookie=hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
-#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462"}
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796784178~acl=/*~id=85436152369223649344186129062577~hmac=62e41c3ad978605664b505a23c87578919b07970d7fb06cda9c7614741f24462
+#EXTVLCOPT:http-cookie=hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36","Referer":"https://www.sonyliv.com/","Origin":"https://www.sonyliv.com","Cookie":"hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871"}
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796870347~acl=/*~id=11619912272745177482571622297758~hmac=56bd8609434906aab31587c52e8d83490b0535511b5216b7a0fd9a48b4171871
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/EKMBCS_Thumbnail-v1/EKMBCS_Thumbnail.png" group-title="Odia",Baiscope Tv
 https://live.ekamraott.com/baiscope/baiscope/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="Odia",Ekamra Bharat Odia
@@ -2077,7 +2077,7 @@ https://amg01821-lovetv-amg01821c5-rlaxx-gb-10444.playouts.now.amagi.tv/ts-eu-w1
 https://amg01681-beondtv-amg01681c1-rlaxx-us-3160.playouts.now.amagi.tv/playlist/amg01681-beondtv-beondtv-rlaxxus/playlist.m3u8?tag_id=102643&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0206&content_producer_name=AmagiConnect_BEONDTV_BEONDTV&content_categories=IAB12%2CIAB1&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
 #EXTINF:-1 tvg-id="deluxeloungehd" tvg-logo="" group-title="Music",Deluxe Lounge HD
 https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/86e11bf7-1e8b-11ef-873a-5d36f52cfa63/0/master.m3u8?uid=&optout=&vendor=whaletvplus&country=&ads%3Agdpr=1&ads%3Atcf=&ads%3Aus_privacy=1YNN&ads%3Aapp_name=whaletvplus&ads%3Adevice_make=&ads%3Adevice_model=&ads%3Atargetad_allowed=&ads.gdpr=0
-#EXTINF:-1 tvg-id="IN38000072R" tvg-name="The Movie Club" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20261201T051342SQUARE.png" group-title="Hindi Movies",The Movie Club
+#EXTINF:-1 tvg-id="IN38000072R" tvg-name="The Movie Club" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20261208T045027SQUARE.png" group-title="Hindi Movies",The Movie Club
 https://jmp2.uk/stvp-IN38000072R
 #EXTINF:-1 tvg-id="IN4000600Q" tvg-name="Bollygold" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20261124T041108SQUARE.png" group-title="Hindi Movies",Bollygold
 https://jmp2.uk/stvp-IN4000600Q
@@ -2099,14 +2099,14 @@ https://jmp2.uk/stvp-IN1600011DE
 https://jmp2.uk/stvp-IN800020ZZ
 #EXTINF:-1 tvg-id="IN39000282A" tvg-name="Thalaivar Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000282A_20260818T082707SQUARE.png" group-title="Music",Thalaivar Hits
 https://jmp2.uk/stvp-IN39000282A
-#EXTINF:-1 tvg-id="IN46000184H" tvg-name="Kings Of Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000184H_20261201T051319SQUARE.png" group-title="Comedy",Kings Of Comedy
+#EXTINF:-1 tvg-id="IN46000184H" tvg-name="Kings Of Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000184H_20261208T045007SQUARE.png" group-title="Comedy",Kings Of Comedy
 https://jmp2.uk/stvp-IN46000184H
-#EXTINF:-1 tvg-id="IN1700011V7" tvg-name="Epic Bharat" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1700011V7_20261124T041113SQUARE.png" group-title="Hindi Entertainment",Epic Bharat
-https://jmp2.uk/stvp-IN1700011V7
 #EXTINF:-1 tvg-id="IN3900027S7" tvg-name="Aashirwad TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900027S7_20261117T051950SQUARE.png" group-title="Spiritual",Aashirwad Tv
 https://jmp2.uk/stvp-IN3900027S7
 #EXTINF:-1 tvg-id="IN3600006RT" tvg-name="Comedy King" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3600006RT_20260623T014707SQUARE.png" group-title="Comedy",Comedy King
 https://jmp2.uk/stvp-IN3600006RT
+#EXTINF:-1 tvg-id="IN1700011V7" tvg-name="Epic Bharat" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1700011V7_20261208T044954SQUARE.png" group-title="Hindi Entertainment",Epic Bharat
+https://jmp2.uk/stvp-IN1700011V7
 #EXTINF:-1 tvg-id="IN300091WU" tvg-name="Sansani Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300091WU_20260623T015633SQUARE.png" group-title="News",Sansani Live
 https://jmp2.uk/stvp-IN300091WU
 #EXTINF:-1 tvg-id="IN2600015OO" tvg-name="Crime Tak" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2600015OO_20260623T014736SQUARE.png" group-title="True Crime",Crime Tak
@@ -2191,10 +2191,10 @@ https://jmp2.uk/stvp-INBD4700017SL
 https://jmp2.uk/stvp-IN3800006RD
 #EXTINF:-1 tvg-id="IN30009003" tvg-name="Dharma Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN30009003_20260623T014742SQUARE.png" group-title="Spiritual",Dharma Live
 https://jmp2.uk/stvp-IN30009003
-#EXTINF:-1 tvg-id="IN25000020M" tvg-name="The Jungle Book" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN25000020M_20261117T052002SQUARE.png" group-title="Kids",The Jungle Book
-https://jmp2.uk/stvp-IN25000020M
-#EXTINF:-1 tvg-id="IN4000625P" tvg-name="Green Gold TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000625P_20261117T051955SQUARE.png" group-title="Kids",Green Gold Tv
+#EXTINF:-1 tvg-id="IN4000625P" tvg-name="Green Gold TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000625P_20261208T045000SQUARE.png" group-title="Kids",Green Gold Tv
 https://jmp2.uk/stvp-IN4000625P
+#EXTINF:-1 tvg-id="IN25000020M" tvg-name="The Jungle Book" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN25000020M_20261208T045020SQUARE.png" group-title="Kids",The Jungle Book
+https://jmp2.uk/stvp-IN25000020M
 #EXTINF:-1 tvg-id="IN4600009F9" tvg-name="Hooray Kids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600009F9_20260623T015044SQUARE.png" group-title="Kids",Hooray Kids
 https://jmp2.uk/stvp-IN4600009F9
 #EXTINF:-1 tvg-id="IN2500003JW" tvg-name="PowerKids TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2500003JW_20261006T042333SQUARE.png" group-title="Kids",Powerkids Tv
@@ -2327,10 +2327,10 @@ https://jmp2.uk/stvp-USBD1200002PM
 https://jmp2.uk/stvp-USBD1200021JM
 #EXTINF:-1 tvg-id="US3900008GK" tvg-name="The Brady Bunch" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900008GK_20261204T021943SQUARE.png" group-title="Classic TV",The Brady Bunch
 https://jmp2.uk/stvp-US3900008GK
-#EXTINF:-1 tvg-id="US300068X7" tvg-name="Samsung Television Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300068X7_20261202T223121SQUARE.png" group-title="Entertainment",Samsung Television Network
+#EXTINF:-1 tvg-id="US1800019OC" tvg-name="Designated Survivor" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800019OC_20261208T205146SQUARE.png" group-title="Drama",Designated Survivor
+https://jmp2.uk/stvp-US1800019OC
+#EXTINF:-1 tvg-id="US300068X7" tvg-name="Samsung Television Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300068X7_20261208T205218SQUARE.png" group-title="Entertainment",Samsung Television Network
 https://jmp2.uk/stvp-US300068X7
-#EXTINF:-1 tvg-id="USBC450000130" tvg-name="BET Pluto TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC450000130_20261204T021911SQUARE.png" group-title="Entertainment",Bet Pluto Tv
-https://jmp2.uk/stvp-USBC450000130
 #EXTINF:-1 tvg-id="USBB2300001QP" tvg-name="ALL ACTION" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300001QP_20260915T194725SQUARE.png" group-title="Action",ALL ACTION
 https://jmp2.uk/stvp-USBB2300001QP
 #EXTINF:-1 tvg-id="US25000075Y" tvg-name="CW FOREVER" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US25000075Y_20261109T015448SQUARE.png" group-title="Entertainment",CW Forever
@@ -2339,10 +2339,10 @@ https://jmp2.uk/stvp-US25000075Y
 https://jmp2.uk/stvp-US25000063S
 #EXTINF:-1 tvg-id="USBC6000225M" tvg-name="ElectricNOW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC6000225M_20250602T231429SQUARE.png" group-title="Sci-Fi",ElectricNOW
 https://jmp2.uk/stvp-USBC6000225M
-#EXTINF:-1 tvg-id="US1800019OC" tvg-name="Designated Survivor" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800019OC_20261106T174959SQUARE.png" group-title="Drama",Designated Survivor
-https://jmp2.uk/stvp-US1800019OC
 #EXTINF:-1 tvg-id="USBD2500012DH" tvg-name="Ebony TV by Lionsgate" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500012DH_20250513T012658SQUARE.png" group-title="Entertainment",Ebony TV by Lionsgate
 https://jmp2.uk/stvp-USBD2500012DH
+#EXTINF:-1 tvg-id="USBC450000130" tvg-name="BET Pluto TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC450000130_20261208T205140SQUARE.png" group-title="Entertainment",Bet Pluto Tv
+https://jmp2.uk/stvp-USBC450000130
 #EXTINF:-1 tvg-id="USBC1000004G8" tvg-name="Shades of Black" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000004G8_20250415T010001SQUARE.png" group-title="Drama",Shades of Black
 https://jmp2.uk/stvp-USBC1000004G8
 #EXTINF:-1 tvg-id="US150000550" tvg-name="50 Cent Action" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US150000550_20261120T235910SQUARE.png" group-title="Movies",Cent Action
@@ -2683,8 +2683,6 @@ https://jmp2.uk/stvp-US3400005I4
 https://jmp2.uk/stvp-US240000434
 #EXTINF:-1 tvg-id="USAJ3504531A" tvg-name="Pluto TV Pixel World" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504531A_20260609T035058SQUARE.png" group-title="Animation",Pluto TV Pixel World
 https://jmp2.uk/stvp-USAJ3504531A
-#EXTINF:-1 tvg-id="USBD35000428O" tvg-name="History 365" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000428O_20261204T021917SQUARE.png" group-title="Documentary",History 365
-https://jmp2.uk/stvp-USBD35000428O
 #EXTINF:-1 tvg-id="USBA3000043LH" tvg-name="Samsung Wild Life" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000043LH_20260907T200450SQUARE.png" group-title="Documentary",Samsung Wild Life
 https://jmp2.uk/stvp-USBA3000043LH
 #EXTINF:-1 tvg-id="USBC2100009GT" tvg-name="The Jack Hanna Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100009GT_20240520T214854SQUARE.png" group-title="Documentary",The Jack Hanna Channel
@@ -2705,6 +2703,8 @@ https://jmp2.uk/stvp-US1300007KZ
 https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 tvg-id="US900001CX" tvg-name="Universe: Mysteries Solved" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US900001CX_20260421T141810SQUARE.png" group-title="Documentary",Universe: Mysteries Solved
 https://jmp2.uk/stvp-US900001CX
+#EXTINF:-1 tvg-id="USBD35000428O" tvg-name="History 365" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000428O_20261208T205156SQUARE.png" group-title="Documentary",History 365
+https://jmp2.uk/stvp-USBD35000428O
 #EXTINF:-1 tvg-id="USBB5200025DO" tvg-name="Modern Marvels Presented by History" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200025DO_20261113T181328SQUARE.png" group-title="Documentary",Modern Marvels Presented by History
 https://jmp2.uk/stvp-USBB5200025DO
 #EXTINF:-1 tvg-id="USBD1200009JI" tvg-name="History & Warfare Now" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200009JI_20250401T004831SQUARE.png" group-title="Documentary",History & Warfare Now
@@ -2765,9 +2765,9 @@ https://jmp2.uk/stvp-USBD3300017XB
 https://jmp2.uk/stvp-USBD3300012VX
 #EXTINF:-1 tvg-id="USAJ3000002OC" tvg-name="Dramon" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3000002OC_20260421T141819SQUARE.png" group-title="Drama",Dramon
 https://jmp2.uk/stvp-USAJ3000002OC
-#EXTINF:-1 tvg-id="US2200004HD" tvg-name="Angelique" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200004HD_20260421T142111SQUARE.png" group-title="Drama",Angelique
+#EXTINF:-1 tvg-id="US2200004HD" tvg-name="Angelique" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200004HD_20261208T045623SQUARE.png" group-title="Drama",Angelique
 https://jmp2.uk/stvp-US2200004HD
-#EXTINF:-1 tvg-id="US4000064JE" tvg-name="40 y 20" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000064JE_20260421T141724SQUARE.png" group-title="Entertainment",y 20
+#EXTINF:-1 tvg-id="US4000064JE" tvg-name="40 y 20" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000064JE_20261208T045527SQUARE.png" group-title="Entertainment",y 20
 https://jmp2.uk/stvp-US4000064JE
 #EXTINF:-1 tvg-id="US370001793" tvg-name="Vevo Holiday" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US370001793_20261202T223137SQUARE.png" group-title="Lifestyle",Vevo Holiday
 https://jmp2.uk/stvp-US370001793
@@ -2831,8 +2831,6 @@ https://jmp2.uk/stvp-US4700007GV
 https://jmp2.uk/stvp-US4700006XL
 #EXTINF:-1 tvg-id="USBD3500022DN" tvg-name="Stingray Greatest Holiday Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20261102T091129SQUARE.png" group-title="Lifestyle",Stingray Greatest Holiday Hits
 https://jmp2.uk/stvp-USBD3500022DN
-#EXTINF:-1 tvg-id="US3600005FR" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261204T021924SQUARE.png" group-title="Lifestyle",Holiday Fireplace Vibes
-https://jmp2.uk/stvp-US3600005FR
 #EXTINF:-1 tvg-id="US700012OU" tvg-name="Ocean Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700012OU_20260421T143410SQUARE.png" group-title="Documentary",Ocean Vibes
 https://jmp2.uk/stvp-US700012OU
 #EXTINF:-1 tvg-id="US1400007V6" tvg-name="Island Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1400007V6_20260421T143152SQUARE.png" group-title="Lifestyle",Island Vibes
@@ -2853,6 +2851,8 @@ https://jmp2.uk/stvp-US2900005NW
 https://jmp2.uk/stvp-US2900004L2
 #EXTINF:-1 tvg-id="USBA3800004EL" tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png" group-title="Lifestyle",Fireplace Vibes
 https://jmp2.uk/stvp-USBA3800004EL
+#EXTINF:-1 tvg-id="US3600005FR" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261208T205202SQUARE.png" group-title="Lifestyle",Holiday Fireplace Vibes
+https://jmp2.uk/stvp-US3600005FR
 #EXTINF:-1 tvg-id="US3600006IN" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600006IN_20261102T091154SQUARE.png" group-title="Lifestyle",Christmas Vibes
 https://jmp2.uk/stvp-US3600006IN
 #EXTINF:-1 tvg-id="GBBC2300003ZQ" tvg-name="Entertainment Hub" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC2300003ZQ_20260609T043650SQUARE.png" group-title="Entertainment",Entertainment Hub
